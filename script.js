@@ -65,7 +65,7 @@ function tick() {
   const diff = WEDDING_DATE - new Date();
   if (diff <= 0) {
     cd.d.textContent = cd.h.textContent = cd.m.textContent = cd.s.textContent = "00";
-    document.querySelector(".countdown__sub").textContent = "Chegou o grande dia! 💛";
+    document.querySelector(".countdown__sub").textContent = "Chegou o grande dia! 💜";
     return;
   }
   const days = Math.floor(diff / 86400000);
@@ -127,10 +127,10 @@ function renderGifts(lista) {
     const progressHtml = isCota
       ? `
         <div class="gift__progress"><span style="width:${pct}%"></span></div>
-        <p class="gift__count">${esgotado ? "Presente completo! 💛" : `Restam: ${g.restam} de ${g.cotas}`}</p>
+        <p class="gift__count">${esgotado ? "Presente completo! 💜" : `Restam: ${g.restam} de ${g.cotas}`}</p>
       `
       : `
-        <p class="gift__count" style="margin-top:14px;">${esgotado ? "Presente já adquirido! 💛" : "Item único · Disponível"}</p>
+        <p class="gift__count" style="margin-top:14px;">${esgotado ? "Presente já adquirido! 💜" : "Item único · Disponível"}</p>
       `;
 
     const card = document.createElement("div");
@@ -246,8 +246,8 @@ form.addEventListener("submit", async (e) => {
   const sucesso = () => {
     if (presenca === "sim") {
       feedback.textContent = companionNames.length > 0
-        ? `Obrigado, ${primeiroNome}! Presença confirmada para ${totalPessoas} pessoas. 💛`
-        : `Obrigado, ${primeiroNome}! Sua presença foi confirmada. 💛`;
+        ? `Obrigado, ${primeiroNome}! Presença confirmada para ${totalPessoas} pessoas. 💜`
+        : `Obrigado, ${primeiroNome}! Sua presença foi confirmada. 💜`;
     } else {
       feedback.textContent = `Que pena, ${primeiroNome}. Sentiremos sua falta, obrigado por avisar.`;
     }
