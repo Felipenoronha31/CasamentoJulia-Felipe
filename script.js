@@ -1,6 +1,6 @@
 /* ===== Config ===== */
 const WEDDING_DATE = new Date("2027-07-04T16:00:00-03:00");
-const PIX_KEY = "julia.felipe@casamento.com";
+const PIX_KEY = "julia.felipe.casamento@gmail.com";
 
 /* URL do Google Apps Script que recebe as confirmações e grava na planilha.
    Siga o passo a passo no README (seção "Coletar confirmações no Google Sheets")
