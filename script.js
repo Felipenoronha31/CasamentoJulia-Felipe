@@ -97,7 +97,7 @@ const galleryGrid = document.getElementById("galleryGrid");
 photos.forEach((src, i) => {
   const fig = document.createElement("figure");
   fig.className = "reveal";
-  fig.innerHTML = `<img loading="lazy" src="${src}" alt="Julia e Felipe - foto ${i + 1}" onerror="this.closest('figure').style.display='none'" />`;
+  fig.innerHTML = `<img loading="lazy" decoding="async" src="${src}" alt="Julia e Felipe - foto ${i + 1}" onerror="this.closest('figure').style.display='none'" />`;
   galleryGrid.appendChild(fig);
 });
 
