@@ -91,7 +91,7 @@ section{padding:104px 24px}
 .loader__inner{text-align:center}
 .loader__names{color:var(--olive-dark);display:flex;justify-content:center}
 .initials-svg{display:block;height:auto;overflow:visible}
-.initials-svg--loader{width:280px;max-width:78vw;transform:translateX(26px)}
+.initials-svg--loader{width:280px;max-width:78vw;transform:translateX(8px)}
 .initials-svg__amp{color:var(--plum-soft)}
 .loader__bar{display:block;width:160px;height:1px;background:var(--line);margin:18px auto 0;overflow:hidden}
 .loader__bar i{display:block;height:100%;width:40%;background:var(--olive);animation:load 1.1s infinite}
