@@ -73,7 +73,7 @@ section{padding:110px 24px}
 .loader__inner{text-align:center}
 .loader__names{color:var(--olive);display:flex;justify-content:center}
 .initials-svg{display:block;height:auto;overflow:visible}
-.initials-svg--loader{width:280px;max-width:78vw}
+.initials-svg--loader{width:280px;max-width:78vw;transform:translateX(14px)}
 .initials-svg__amp{color:var(--plum-soft)}
 .nav.scrolled .initials-svg__amp{color:var(--plum-soft)}
 .nav:not(.scrolled) .initials-svg__amp{color:#e4bfd3}
@@ -106,19 +106,15 @@ section{padding:110px 24px}
 /* ===== Hero ===== */
 .hero{
   position:relative;min-height:100vh;display:flex;align-items:center;justify-content:center;
-  text-align:center;color:#fff;padding:0 24px;
-  background:linear-gradient(120deg,var(--olive-dark),var(--plum-dark)),
-    url("img/fundo-topo.jpg") center/cover;
+  text-align:center;color:#f5edf2;padding:0 24px;
+  background:var(--plum-dark);
 }
-.hero__overlay{position:absolute;inset:0;background:linear-gradient(135deg,rgba(63,94,75,.72),rgba(94,52,76,.72))}
-.hero__content{position:relative;z-index:2;max-width:760px}
+.hero__overlay{position:absolute;inset:0;background:var(--plum-dark)}
+.hero__content{position:relative;z-index:2;max-width:900px}
 .hero__pre{font-family:var(--script);font-size:2.6rem;color:#edd4e1;margin-bottom:6px}
-.hero__names{line-height:1;display:flex;flex-direction:column;align-items:center}
-.hero__names span{display:flex;justify-content:center;color:#e4bfd3;margin:6px 0}
+.hero__names{line-height:1;display:flex;justify-content:center;color:#f5edf2}
 .script-svg{display:block;height:auto;overflow:visible}
-.script-svg--julia{width:clamp(220px,36vw,340px)}
-.script-svg--amp{width:clamp(54px,8vw,82px)}
-.script-svg--felipe{width:clamp(240px,40vw,375px)}
+.script-svg--hero{width:min(760px,90vw)}
 .hero__date{font-family:var(--trajan);font-weight:300;letter-spacing:.28em;text-transform:uppercase;font-size:.85rem;margin:22px 0 34px}
 .hero__scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:2}
 .hero__scroll span{display:block;width:22px;height:38px;border:1px solid rgba(255,255,255,.6);border-radius:14px;position:relative}
