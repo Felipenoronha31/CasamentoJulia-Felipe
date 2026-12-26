@@ -116,6 +116,9 @@ document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 const BRL = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 const giftsGrid = document.getElementById("giftsGrid");
 
+/* Se a foto do presente não existir em img/, mostra a orquídea no lugar. */
+const GIFT_PLACEHOLDER = '<svg class="sprig" viewBox="0 0 440 500" aria-hidden="true"><use href="#sprig"/></svg>';
+
 function renderGifts(lista) {
   giftsGrid.innerHTML = "";
   lista.forEach((g) => {
@@ -137,7 +140,7 @@ function renderGifts(lista) {
     card.className = "gift__card reveal" + (esgotado ? " gift__card--done" : "");
     card.innerHTML = `
       ${g.priority ? '<span class="gift__badge" title="Item mais desejado">★</span>' : ""}
-      <div class="gift__photo"><img loading="lazy" src="${g.img}" alt="${g.nome}" /></div>
+      <div class="gift__photo"><img loading="lazy" src="${g.img}" alt="${g.nome}" onerror="this.outerHTML=GIFT_PLACEHOLDER" /></div>
       <h3>${g.nome}</h3>
       <p class="gift__price">${BRL.format(g.valorCota)}</p>
       ${progressHtml}
