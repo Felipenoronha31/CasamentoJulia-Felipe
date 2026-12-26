@@ -206,8 +206,9 @@ section{padding:104px 24px}
 .gallery{background:var(--sage)}
 .gallery .section__title::before,.gallery .section__title::after{background:#b9c2b0}
 .gallery__grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;max-width:1120px;margin:0 auto}
-.gallery__grid figure{background:var(--bg);border:1px solid #c3cbba;padding:9px;aspect-ratio:3/4;overflow:hidden}
-.gallery__grid img{width:100%;height:100%;object-fit:cover}
+.gallery__grid figure{border:9px solid var(--bg);outline:1px solid #c3cbba;aspect-ratio:3/4;overflow:hidden;cursor:pointer}
+.gallery__grid img{width:100%;height:100%;object-fit:cover;transition:transform .7s ease}
+.gallery__grid figure:hover img{transform:scale(1.08)}
 
 /* ===== Gifts ===== */
 .gifts__intro{max-width:720px;margin:0 auto 54px;text-align:center;color:var(--ink-soft)}
@@ -221,7 +222,8 @@ section{padding:104px 24px}
 .gift__card:hover{border-color:var(--olive-soft)}
 .gift__badge{position:absolute;top:12px;right:12px;z-index:2;width:30px;height:30px;border-radius:50%;background:var(--olive);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:.85rem;line-height:1}
 .gift__photo{aspect-ratio:4/3;overflow:hidden;background:var(--sage);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center}
-.gift__photo img{width:100%;height:100%;object-fit:cover}
+.gift__photo img{width:100%;height:100%;object-fit:cover;transition:transform .6s ease}
+.gift__card:hover .gift__photo img{transform:scale(1.06)}
 .gift__photo:has(.sprig){background:var(--olive-soft)}
 .gift__photo .sprig{height:92%;width:auto}
 .gift__card h3{font-size:1.02rem;margin:20px 22px 4px;flex:1}
