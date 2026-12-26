@@ -44,9 +44,11 @@ a{color:inherit;text-decoration:none}
 section{padding:104px 24px}
 :focus-visible{outline:2px solid var(--olive);outline-offset:3px}
 
-/* ===== Ilustrações e ícones (símbolos no início do index.html) ===== */
+/* ===== Aquarelas e ícones =====
+   img/flores.webp é a flor original, sem alteração de formato. O efeito de
+   aquarela vem só do modo de mesclagem: multiply em fundo claro, screen no roxo. */
 .sprite{position:absolute;width:0;height:0;overflow:hidden}
-.sprig{display:block;pointer-events:none;overflow:visible}
+.sprig{display:block;pointer-events:none;max-width:none;mix-blend-mode:multiply;opacity:.85}
 .sprig--flip{transform:scaleX(-1)}
 .icon{display:block;width:46px;height:46px;margin:0 auto 16px;color:var(--olive);fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
 
@@ -126,9 +128,9 @@ section{padding:104px 24px}
 .script-svg--hero{width:min(720px,84vw)}
 .script-svg__amp{color:#c9b8cc}
 .hero__date{font-family:var(--trajan);font-weight:300;letter-spacing:.2em;font-size:1.05rem;margin:26px 0 34px}
-.hero__sprig{position:absolute;z-index:1;bottom:-50px;width:clamp(230px,29vw,430px);height:auto}
-.hero__sprig--l{left:-56px}
-.hero__sprig--r{right:-56px}
+.hero__sprig{mix-blend-mode:screen;opacity:.65;position:absolute;z-index:1;bottom:-60px;width:clamp(260px,35vw,540px);height:auto}
+.hero__sprig--l{left:-64px}
+.hero__sprig--r{right:-64px}
 .hero__scroll{position:absolute;bottom:32px;left:50%;transform:translateX(-50%);z-index:2}
 .hero__scroll span{display:block;width:22px;height:38px;border:1px solid rgba(246,243,239,.6);border-radius:14px;position:relative}
 .hero__scroll span::after{content:"";position:absolute;top:7px;left:50%;transform:translateX(-50%);width:4px;height:8px;background:var(--bg);border-radius:3px;animation:scroll 1.6s infinite}
@@ -183,7 +185,7 @@ section{padding:104px 24px}
 .event__card--dress h3{font-weight:300;font-size:1.9rem;letter-spacing:.06em}
 .event__card--dress h3::after{content:"";display:block;width:44px;height:1px;background:var(--olive-soft);margin-top:12px}
 .event__card--dress p:last-of-type{max-width:30em}
-.event__sprig{position:absolute;right:24px;bottom:8px;width:250px;height:auto}
+.event__sprig{position:absolute;right:14px;bottom:-14px;width:300px;height:auto}
 
 /* ===== Schedule ===== */
 .schedule{padding-top:20px}
@@ -214,7 +216,7 @@ section{padding:104px 24px}
 .gift__badge{position:absolute;top:12px;right:12px;z-index:2;width:30px;height:30px;border-radius:50%;background:var(--olive);color:var(--bg);display:flex;align-items:center;justify-content:center;font-size:.85rem;line-height:1}
 .gift__photo{aspect-ratio:4/3;overflow:hidden;background:var(--sage);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:center}
 .gift__photo img{width:100%;height:100%;object-fit:cover}
-.gift__photo .sprig{height:78%;width:auto}
+.gift__photo .sprig{height:92%;width:auto}
 .gift__card h3{font-size:1.02rem;margin:20px 22px 4px;flex:1}
 .gift__price{font-family:var(--trajan);font-weight:600;font-size:1.15rem;color:var(--olive);margin:0 22px 14px}
 .gift__progress{height:3px;background:var(--sage-line);margin:0 22px 11px;overflow:hidden}
@@ -258,12 +260,13 @@ section{padding:104px 24px}
 .rsvp__feedback{text-align:center;margin-top:16px;color:var(--olive);min-height:1.5em}
 
 /* ===== Footer ===== */
-.footer{position:relative;overflow:hidden;background:var(--olive-dark);color:var(--bg);text-align:center;padding:92px 24px 84px}
-.footer__names{display:flex;justify-content:center}
+.footer{position:relative;overflow:hidden;background:var(--sage);color:var(--olive-dark);text-align:center;padding:104px 24px 100px}
+.footer .script-svg__amp{color:var(--plum-soft)}
+.footer__names{position:relative;display:flex;justify-content:center}
 .script-svg--footer{width:min(400px,74vw)}
 .footer__date{font-family:var(--trajan);font-weight:300;font-size:1.1rem;letter-spacing:.2em;margin:22px 0 8px}
-.footer__tag{font-style:italic;color:#c5cdbd}
-.footer__sprig{position:absolute;bottom:-24px;width:clamp(150px,23vw,290px);height:auto}
+.footer__tag{font-style:italic;color:var(--ink-soft)}
+.footer__sprig{position:absolute;bottom:-34px;width:clamp(200px,28vw,370px);height:auto}
 .footer__sprig--l{left:max(-20px,calc((100vw - 1240px)/2))}
 .footer__sprig--r{right:max(-20px,calc((100vw - 1240px)/2))}
 
@@ -310,7 +313,7 @@ section{padding:104px 24px}
   .nav__links a{color:var(--ink);padding:16px 0;border-bottom:1px solid var(--line);font-size:.85rem}
   .nav__links a::after{display:none}
 
-  .hero__sprig{bottom:-24px;width:clamp(180px,46vw,300px)}
+  .hero__sprig{bottom:-24px;width:clamp(210px,58vw,380px)}
   .hero__sprig--l{left:-44px}
   .hero__sprig--r{right:-44px}
 
@@ -323,7 +326,7 @@ section{padding:104px 24px}
 
   .gallery__grid{grid-template-columns:1fr 1fr;gap:12px}
   .event__card--dress{padding:44px 250px 44px 36px}
-  .event__sprig{width:210px;right:12px}
+  .event__sprig{width:240px;right:4px}
 }
 @media(max-width:620px){
   .section__head{margin-bottom:42px}
@@ -336,7 +339,7 @@ section{padding:104px 24px}
   .event__grid{grid-template-columns:1fr}
   .event__card{padding:38px 24px}
   .event__card--dress{padding:38px 28px 230px}
-  .event__sprig{width:186px;right:14px}
+  .event__sprig{width:226px;right:4px}
   .timeline__item{padding-left:32px}
   .timeline__card{padding:24px 22px}
   .rsvp__form{padding:36px 22px}
