@@ -116,8 +116,8 @@ document.querySelectorAll(".reveal").forEach(el => io.observe(el));
 const BRL = new Intl.NumberFormat("pt-BR", { style: "currency", currency: "BRL" });
 const giftsGrid = document.getElementById("giftsGrid");
 
-/* Se a foto do presente não existir em img/, mostra a orquídea no lugar. */
-const GIFT_PLACEHOLDER = '<svg class="sprig" viewBox="0 0 440 500" aria-hidden="true"><use href="#sprig"/></svg>';
+/* Se a foto do presente não existir em img/, mostra a flor no lugar. */
+const GIFT_PLACEHOLDER = '<svg class="sprig" viewBox="0 0 440 440" aria-hidden="true"><use href="#sprig"/></svg>';
 
 function renderGifts(lista) {
   giftsGrid.innerHTML = "";
