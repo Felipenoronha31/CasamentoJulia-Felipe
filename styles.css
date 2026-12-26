@@ -169,14 +169,16 @@ section{padding:104px 24px}
 .timeline__card h3{font-size:1.3rem;margin-bottom:6px}
 .timeline__card p{color:var(--ink-soft)}
 
-/* ===== Quote (foto fixa: a página desliza por cima; overlay liso) =====
-   O clip-path recorta a foto fixa na área da seção. Funciona também no iPhone,
+/* ===== Quote (verso no roxo liso + foto fixa: a página desliza sobre ela) =====
+   O clip-path recorta a foto fixa. Funciona também no iPhone,
    onde background-attachment:fixed não funciona. */
-.quote{position:relative;clip-path:inset(0);min-height:85vh;display:flex;align-items:center;justify-content:center;background:var(--plum-dark);color:var(--bg);text-align:center;padding:120px 24px}
-.quote::before{content:"";position:fixed;top:0;left:0;width:100%;height:100vh;height:100lvh;background:url("img/fundo-citacao.jpg") 50% 68%/cover}
-.quote::after{content:"";position:absolute;inset:0;background:var(--plum-dark);opacity:.66}
-.quote__inner{position:relative;z-index:1}
-.quote__text{font-weight:300;font-family:var(--trajan);font-size:clamp(1.15rem,2.5vw,1.75rem);line-height:1.6;max-width:860px;margin:0 auto 26px;text-wrap:balance}
+.quote{padding-bottom:0}
+.quote__panel{display:grid;grid-template-columns:1fr 1fr;max-width:1080px;min-height:400px;margin:0 auto;background:var(--plum-dark);color:var(--bg);clip-path:inset(0 round var(--radius))}
+.quote__inner{align-self:center;padding:48px 52px}
+.quote__photo{position:relative;clip-path:inset(0)}
+.quote__photo::before{content:"";position:fixed;top:0;width:min(540px,50vw);height:100vh;height:100lvh;background:url("img/fundo-citacao.jpg") 55% 100%/max(100%,82vh) auto}
+.quote__photo::after{content:"";position:absolute;inset:0;background:var(--plum-dark);opacity:.22}
+.quote__text{font-family:var(--trajan);font-weight:300;font-size:clamp(1.1rem,1.9vw,1.4rem);line-height:1.65;margin-bottom:22px}
 .quote__ref{font-family:var(--trajan);font-weight:600;letter-spacing:.16em;font-size:.86rem;color:#c9b8cc}
 
 /* ===== Event ===== */
@@ -336,7 +338,10 @@ section{padding:104px 24px}
   .event__sprig{width:240px;right:4px}
 }
 @media(max-width:620px){
-  .quote{align-items:flex-start;padding-top:96px} /* versículo acima das mãos */
+  .quote__panel{grid-template-columns:1fr}
+  .quote__inner{padding:40px 28px;text-align:center}
+  .quote__photo{height:300px}
+  .quote__photo::before{width:100vw;background-size:max(100%,72vh) auto;background-position:50% 60%}
   .section__head{margin-bottom:42px}
   .section__title{gap:14px}
   .section__title::before,.section__title::after{min-width:12px;max-width:40px}
